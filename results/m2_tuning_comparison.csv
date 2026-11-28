@@ -1,0 +1,4 @@
+model,default_f1,tuned_f1,tuned_f1_std,default_auc,tuned_auc,tuned_acc,tuned_train_f1,f1_gain
+LogReg,0.6697,0.6885,0.0038,0.9082,0.9114,0.8147,0.69,0.0188
+RandomForest,0.6611,0.7016,0.0072,0.8997,0.9141,0.8427,0.8337,0.0405
+HistGB,0.7025,0.711,0.0057,0.9244,0.9236,0.8327,0.7523,0.0085
