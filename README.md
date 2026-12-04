@@ -26,6 +26,6 @@ The `data` folder holds two files. `adult-all.csv` is the full dataset, with adu
 
 ## How to run
 
-1. Install Python 3.10 or later with pandas, numpy, scipy, scikit-learn, statsmodels, matplotlib and seaborn.
+1. Install Python 3.10 or later with pandas, numpy, scipy, scikit-learn, statsmodels, matplotlib, seaborn and joblib. The AI script in Milestone 3 uses joblib to save its model.
 2. Open `Coursework_2400168.ipynb` from this folder and run all cells. You can also run the three milestone notebooks in order, 1 to 3. They hold the same code.
 3. A full run takes about 45 minutes. Most of that time goes to the hyperparameter searches in Milestone 2.
