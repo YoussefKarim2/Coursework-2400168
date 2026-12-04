@@ -3,3 +3,4 @@
 __pycache__/
 _to_delete/
 income_model.joblib
+.venv/
