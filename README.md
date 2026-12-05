@@ -15,10 +15,7 @@ The `data` folder holds two files. `adult-all.csv` is the full dataset, with adu
 
 | File | Contents |
 | --- | --- |
-| `Coursework_2400168.ipynb` | All code in one notebook, in three parts that follow the three milestones |
-| `Milestone1_2400168.ipynb` | Milestone 1: problem definition, subsample and pre-processing |
-| `Milestone2_2400168.ipynb` | Milestone 2: KMeans features, three models, tuning and test results |
-| `Milestone3_2400168.ipynb` | Milestone 3: the AI baseline compared with my tuned model |
+| `Coursework_2400168.ipynb` | All the code, in three parts that follow the three milestones, saved with its outputs |
 | `Report_2400168.docx` | The written report |
 | `data/` | The full dataset and my subsample |
 | `figs/` | Figures saved by the notebook |
@@ -26,6 +23,6 @@ The `data` folder holds two files. `adult-all.csv` is the full dataset, with adu
 
 ## How to run
 
-1. Install Python 3.10 or later with pandas, numpy, scipy, scikit-learn, statsmodels, matplotlib, seaborn and joblib. The AI script in Milestone 3 uses joblib to save its model.
-2. Open `Coursework_2400168.ipynb` from this folder and run all cells. You can also run the three milestone notebooks in order, 1 to 3. They hold the same code.
-3. A full run takes about 45 minutes. Most of that time goes to the hyperparameter searches in Milestone 2.
+1. Install Python 3.10 or later with pandas, numpy, scipy, scikit-learn, statsmodels, matplotlib, seaborn and joblib. The AI script in Part 3 uses joblib to save its model.
+2. Open `Coursework_2400168.ipynb` from this folder and run all cells.
+3. A full run takes about 45 minutes. Most of that time goes to the hyperparameter searches in Part 2.
